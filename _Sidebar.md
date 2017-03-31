@@ -1,2 +1,2 @@
 * [Home](Home)
-* [Images](embedding-images)
+* [Embedding Images](embedding-images)
