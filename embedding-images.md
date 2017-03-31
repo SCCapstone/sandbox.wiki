@@ -9,7 +9,8 @@ link to it using a relative link. As shown below, using standard markdown.
 ![bros](img/bros.jpg)
 
 But, if you want to change the width or height of the image you have
-to use HTML, with the width and height attributes, as such:
+to use HTML, with the width and height attributes. Yes, you can embed
+bits of HTML in your markdown. It will work:
 
 ``` html
 <img src="img/bros.jpg" alt="Beagle Bros" width="100"/>
