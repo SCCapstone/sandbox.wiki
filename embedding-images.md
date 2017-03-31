@@ -1,5 +1,3 @@
-# Embedding Images
-
 To embed an image you need a URL to it. If you git-clone your wiki
 locally you can then just add the image to the wiki directory and then
 link to it using a relative link. As shown below, using standard markdown.
