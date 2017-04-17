@@ -16,6 +16,7 @@ bits of HTML in your markdown. It will work:
 <img src="img/bros.jpg" alt="Beagle Bros" width="100"/>
 ```
 
+
 <img src="img/bros.jpg" alt="Beagle Bros" width="100"/>
 
 
