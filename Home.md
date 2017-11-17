@@ -2,6 +2,11 @@ Welcome to the sandbox wiki!
 
 <<GlobalTOC()>>
 
+{{{{{{ blue-modern
+    alice->bob: Test
+    bob->alice: Test response
+}}}}}}
+
 Welcome to zombocom. This is a test.
 
 The [#56 #55 #54](https://github.com/SCCapstone/sandbox/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%2056%2055%2054)
