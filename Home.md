@@ -1,6 +1,6 @@
 Welcome to the sandbox wiki!
 
-<<AllPages()>>
+<<GlobalTOC()>>
 
 Welcome to zombocom. This is a test.
 
