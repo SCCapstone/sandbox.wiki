@@ -1,11 +1,5 @@
 Welcome to the sandbox wiki!
 
-<<GlobalTOC()>>
-
-{{{{{{ blue-modern
-    alice->bob: Test
-    bob->alice: Test response
-}}}}}}
 
 Welcome to zombocom. This is a test.
 
